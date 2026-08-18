@@ -1,3 +1,5 @@
+
+
 ## About
 ### Overview
 Python script to automate the creation of Dota 2 compelation videos from full games. This will first download the full video, gather the relevant timestamps of clips, split the video up at these timestamps, add the dotaClipz logo, automatically create a thumbnail, then (future update) upload the video to youtube using the Data API. 
@@ -21,8 +23,7 @@ Eventually we will use the youtube data API to upload these compelations automat
 ## Dependencies
 The propper version of FFMPEG for ur system needs to be installed and the exe needs to either be in /bin or your path. For me this was ffmpeg-release-arm64-static.tar.xz 
 
-Need 5 folders in base dir, "finishedVideos", "logs", "thumbnailCreation", "videoClips", "rawVideos"
+Need 5 folders in base dir, "finishedVideos", "logs", "thumbnailCreation", "videoclips", "rawVideos"
 
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
-
